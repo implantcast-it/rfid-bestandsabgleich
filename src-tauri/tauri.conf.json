@@ -9,7 +9,7 @@
     "active": true,
     "targets": ["nsis"],
     "windows": {
-      "certificateThumbprint": "E44F7AD5DD7B9A9D9C99DC52A110152911770695",
+      "certificateThumbprint": "33e38d6c36cce144eb773f52895afe37c150b0cc",
       "digestAlgorithm": "sha256",
       "timestampUrl": "http://timestamp.digicert.com"
     },
